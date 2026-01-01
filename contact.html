@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>מרצדס יצירת קשר</title>
+    <link rel="stylesheet" href="contact.css">
+    <link rel="icon" type="image/x-icon" href="logo.png">
+</head>
+
+<body>
+    <header>
+        <div id="divNavHeader">
+            <nav>
+                <a href="Main.html"><strong>דף הבית</strong></a>
+                <a href="aboutUs.html"><strong>אודותינו</strong></a>
+                <a href="models.html"><strong>דגמים</strong></a>
+                <a href="showrooms.html"><strong>סניפים</strong></a>
+                <a href="upgrade.html"><strong>שדרוגים</strong></a>
+            </nav>
+        </div>
+    </header>
+    <div id="allForm">
+        <form>
+            <fieldset>
+                <legend>
+                    <h1><strong> צור קשר📞☎</strong></h1>
+                </legend>
+                <div class="divform">
+                    <label><b>שם פרטי:</b></label>
+                    <div class="input"> <input type="text" id="firstName" required><span id="star">*</span></div>
+                </div>
+                <div class="divform">
+                    <label><b>שם משפחה:</b></label>
+                    <div class="input"> <input type="text" id="lastName" required><span id="star">*</span></div>
+                </div>
+                <div class="divform">
+                    <label><b>טלפון:</b></label>
+                    <div class="input"> <input type="text" id="phone" pattern="[0-9]{10}" required><span
+                            id="star">*</span>
+                    </div>
+                </div>
+                <div class="divform">
+                    <label><b>מייל:</b></label>
+                    <div class="input"> <input class="input" type="email" id="email"></div>
+                </div>
+                <div class="divform">
+                    <label><b>נושא פנייה:</b></label>
+                    <select class="input" id="subjectOfAppeal">
+                        <option value="רכישת רכב חדש">רכישת רכב חדש</option>
+                        <option value="שירות לקוחות">שירות לקוחות</option>
+                        <option value="חלפים">חלפים</option>
+                        <option value="מרצדס עסקים">מרצדס עסקים</option>
+                        <option value="אחר">אחר</option>
+                    </select>
+                </div>
+                <div class="divform">
+                    <label><b>דגם:</b></label>
+                    <select class="input" id="model" placeholder="בחר דגם"> <!--required איך עושים פה-->
+                        <option value="A-class">A-class</option>
+                        <option value="C class">C class</option>
+                        <option value="CLA class">CLA class</option>
+                        <option value="CLS class">CLS class</option>
+                        <option value="E class">E class</option>
+                        <option value="EQA">EQA</option>
+                        <option value="EQB">EQB</option>
+                        <option value="EQC">EQC</option>
+                        <option value="EQE">EQE</option>
+                        <option value="EQS">EQS</option>
+                        <option value="G class">G class</option>
+                        <option value="GLA class">GLA class</option>
+                        <option value="GLC class">GLC class</option>
+                        <option value="GLE class">GLE class</option>
+                        <option value="GLS class">GLS class</option>
+                        <option value="S class">S class</option>
+                    </select>
+                    <span class="error" role="alert" id="star">*</span>
+                </div>
+                <div class="divform">
+                    <label><b>אולם תצוגה:</b></label>
+                    <select class="input" id="showroom">
+                        <option value="אולם מרכזי-הרצליה">אולם מרכזי-הרצליה</option>
+                        <option value="אולם תצוגה אשדוד">אולם תצוגה אשדוד</option>
+                        <option value="אולם תצוגה באר שבע">אולם תצוגה באר שבע</option>
+                        <option value="אולם תצוגה חיפה">אולם תצוגה חיפה</option>
+                        <option value="אולם תצוגה ירושלים">אולם תצוגה ירושלים</option>
+                        <option value="אולם תצוגה כפר כנא">אולם תצוגה כפר כנא</option>
+                        <option value="אולם תצוגה כרמיאל">אולם תצוגה כרמיאל</option>
+                    </select>
+                    <span class="error" role="alert" id="star">*</span>
+                </div>
+                <div id="bottomForm">
+                    <div class="divform">
+                        <input class="finishForm" type="reset" value="מחק">
+                    </div>
+                    <div class="divform">
+                        <input class="finishForm" type="submit" id="submit" value="שלח טופס">
+                    </div>
+                </div>
+
+                <!-- <img src="https://www.sadeflowers.co.il/wp-content/uploads/2019/09/%D7%96%D7%A8-%D7%90%D7%93%D7%95%D7%9D-%D7%9C%D7%91%D7%9F-%D7%95%D7%A8%D7%93%D7%99%D7%9D-%D7%95%D7%9C%D7%99%D7%96%D7%99-1.gif" -->
+                <!-- width="300xp"> -->
+        </form>
+    </div>
+    <footer>
+        
+        <div id="divFooter">
+
+            <!-- <a href="Main.html"><strong>דף הבית</strong></a>
+            <a href="models.html"><strong>דגמים</strong></a>
+            <a href="contact.html"><strong>יצירת קשר</strong></a>
+            <a href="upgrade.html"><strong>שדרוגים</strong></a>
+            <a href="showrooms.html"><strong>סניפים</strong></a> -->
+            <!-- <a href="https://wa.me/972547318260">
+                <img src="https://www.mercedes-benz.co.il/wp-content/themes/mercedes/images/w-contact-btn.svg"
+                    alt="צור קשר באמצעות וואצאפ">
+            </a> -->
+            <a href="mailto:Mercedes.online@colmobil.co.il">
+                <img src="https://ssl.gstatic.com/ui/v1/icons/mail/rfr/logo_gmail_lockup_default_1x_rtl_r5.png"
+                    alt="צור קשר באמצעות מייל">
+            </a>
+      
+
+        </div>
+    </footer>
+
+
+</body>
+
+</html>

@@ -1,0 +1,130 @@
+body {
+    direction: rtl;
+    background-color: black;
+}
+
+header {
+    position: sticky;
+    top: 0px;
+    background-color: black;
+}
+
+#divNavHeader {
+    padding-top: 10px;
+    text-align: center;
+    font-size: large;
+}
+
+#divNavHeader a {
+    display: inline-block;
+    background-color: rgb(249, 247, 249);
+    margin: auto;
+    width: 15%;
+    height: 40px;
+    text-decoration: none;
+    color: black;
+    padding: 1% 1% 0% 1%;
+    font-size: 100%;
+    border: 2px solid;
+    border-radius: 12px;
+}
+
+#divNavHeader a:hover {
+    background-color: black;
+    color: white;
+}
+
+strong {
+    font-size: larger;
+}
+
+footer {
+    width: 100%;
+    height: 30px;
+    margin-top: 10px;
+    border-top: 2px dotted white;
+}
+
+#divFooter {
+    font-size: 15px;
+    display: flex;
+    text-align: center;
+    background-color: black;
+}
+
+#divFooter a {
+    color: white;
+    margin-left: 20px;
+    flex: 7;
+    margin-bottom: 10px;
+    width: 15%;
+    height: 50px;
+    margin-top: 15px;
+    font-size: 20px;
+    padding: 0% 0.5% 0.5% 1%;
+}
+
+#divFooter a :hover {
+    font-size: 30px;
+}
+
+h1 {
+    text-align: center;
+}
+
+#allForm {
+    margin-top: 10px;
+    padding-top: 5px;
+    height: 100vh;
+    background-image: url("oldMercedes.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+form {
+    text-align: justify;
+    height: 600px;
+    width: 55%;
+    background-color: rgba(128, 128, 128, 0.421);
+    border: 2px solid;
+    border-radius: 20px;
+    padding: 1% 1% 0% 1%;
+    margin-right: 20%;
+    margin-left: 20%;
+    margin-top: 5%;
+    margin-bottom: 10%;
+
+}
+
+.divform {
+    font-size: 20px;
+    padding-bottom: 10px;
+}
+
+#star {
+    color: red;
+}
+
+.input {
+    flex-direction: column;
+}
+
+input {
+    width: 25%;
+}
+
+#bottomForm {
+    display: flex;
+    direction: ltr;
+    margin-top: 12vh;
+}
+
+.finishForm {
+    flex: 2;
+    flex-direction: row;
+    width: fit-content;
+    margin-left: 10px;
+    border: 2px solid;
+}
